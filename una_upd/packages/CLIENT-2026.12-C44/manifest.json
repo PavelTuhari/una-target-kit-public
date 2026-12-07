@@ -1,0 +1,39 @@
+{
+ "id": "CLIENT-2026.12-C44",
+ "title": {
+  "ro": "UN$FUNCTS: conturile CLIENT pentru costul și venitul vânzărilor (corecția mutării din MODEL)",
+  "ru": "UN$FUNCTS: счета CLIENT для себестоимости и выручки продаж (исправление переноса из MODEL)",
+  "en": "UN$FUNCTS: CLIENT accounts for cost of sales and sales revenue (fix of the MODEL transfer)"
+ },
+ "legal": {
+  "ro": "Corecție tehnică, 07.12.2026",
+  "ru": "Техническое исправление, 07.12.2026",
+  "en": "Technical fix, 07.12.2026"
+ },
+ "kind": "fix",
+ "status": "lege",
+ "effective": "2026-12-07",
+ "requires": [],
+ "source": {
+  "profile": "CLIENT@test",
+  "label": "CLIENT@TEST",
+  "exported": "2026-12-07 14:56:38"
+ },
+ "items": [
+  {
+   "type": "sql",
+   "name": "01_un_functs",
+   "file": "sql/01_un_functs.sql",
+   "undo": "sql/01_un_functs_undo.sql",
+   "title": "UN$FUNCTS.GETCONT_VINZ7 / GETCONT_VINZ6: conturile CLIENT"
+  }
+ ],
+ "refs": [],
+ "files": {
+  "NOTE_EN.md": "8cca6f8984458452a14b0c2b0ae1ed6b95ea7b72871e0c9dfc756a035ceb0993",
+  "NOTE_RO.md": "a180115301474f1473114c1f5e889708cc184454e2fee0f0051ec49f852e5450",
+  "NOTE_RU.md": "ca825dc1e33d1a7ea9447d1b431ef49ea3682427e26f508474d838bbdcbf1f2b",
+  "sql/01_un_functs.sql": "4cb2e4c3db72ce3eed353682aecfbcf11b37057109671bffad13eb5b0ed9c9cd",
+  "sql/01_un_functs_undo.sql": "ad74e1b056ee1d3b4aa4cbefd5c05915a428649f709dd33ca038482957eaac0b"
+ }
+}

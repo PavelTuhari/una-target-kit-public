@@ -1,0 +1,64 @@
+{
+ "id": "CLIENT-2026.11-L11",
+ "title": {
+  "ro": "Calendarul de producție 2027 (sărbători, norme de zile și ore)",
+  "ru": "Производственный календарь 2027 (праздники, нормы дней и часов)",
+  "en": "Production calendar 2027 (holidays, day and hour norms)"
+ },
+ "legal": {
+  "ro": "Codul muncii nr. 154/2003, art. 95 și art. 111",
+  "ru": "Трудовой кодекс № 154/2003, ст. 95 и ст. 111",
+  "en": "Labour Code no. 154/2003, art. 95 and art. 111"
+ },
+ "kind": "legislativ",
+ "status": "lege",
+ "effective": "2027-01-01",
+ "requires": [],
+ "source": {
+  "profile": "CLIENT@test",
+  "label": "CLIENT@TEST",
+  "exported": "2026-11-14 15:44:08"
+ },
+ "items": [
+  {
+   "type": "rows",
+   "table": "TSLRPRM_CALEND_PRAZDN",
+   "key": [
+    "DD"
+   ],
+   "file": "data/TSLRPRM_CALEND_PRAZDN.json",
+   "mode": "insert_missing",
+   "count": 13
+  },
+  {
+   "type": "rows",
+   "table": "TSLRPRM_CALENDM",
+   "key": [
+    "DD"
+   ],
+   "file": "data/TSLRPRM_CALENDM.json",
+   "mode": "insert_missing",
+   "count": 12
+  },
+  {
+   "type": "rows",
+   "table": "TSLRPRM_CALENDDL",
+   "key": [
+    "TIP_R_18",
+    "DD"
+   ],
+   "file": "data/TSLRPRM_CALENDDL.json",
+   "mode": "insert_missing",
+   "count": 36
+  }
+ ],
+ "refs": [],
+ "files": {
+  "NOTE_EN.md": "4e4f86638b3dc79817d5c1d2d7b72e7ee218dce3bf5cfa57e7fe42f6d12aa38e",
+  "NOTE_RO.md": "4e81eb4716b5986dfddb493873a657678f52f6da078459daa5c844361a8845c7",
+  "NOTE_RU.md": "fdf8095892bb7023adf3e2711b64deaddbc6f5c8355f003c9c2b4b0dfadf67ec",
+  "data/TSLRPRM_CALENDDL.json": "ce1dfedb713d8fe4bd627bf943f4a15a960da5c52c357ddbe25b0b46ae55caab",
+  "data/TSLRPRM_CALENDM.json": "91ffde6be991e9f8359263c82408f85ac81bc8261255e42d1718a9b949168c08",
+  "data/TSLRPRM_CALEND_PRAZDN.json": "556437ffbcaf4556d64f4ca90cc9a7a49bb0f6b488a4f5727c16e196d5c45364"
+ }
+}

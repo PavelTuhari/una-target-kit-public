@@ -1,0 +1,17 @@
+{
+  "_comment": "Copiați în kit_config.json (nu intră în git) și completați. Fără parole: parola stă numai în fișierul «pwfile».",
+  "project_root": "<KIT_ROOT — gol sau <...> = directorul acestui fișier>",
+  "oracle_home": "<ORACLE_HOME, de ex. X:\\Oracle\\product\\dbhome — clientul Oracle pe 64 de biți (oracledb thick)>",
+  "tns_admin": "<TNS_ADMIN — directorul cu tnsnames.ora în care sunt aliasurile sursei și țintei>",
+  "dpump_dir": "<director local pentru fișierele Data Pump / SQLFILE>",
+  "una_v6_dist": "<directorul distribuției UNA v6 (mapPortableClient, latest.txt)>",
+  "una_v6_root": "<directorul în care se dezarhivează clientul UNA v6 (nu pe discul sistem plin)>",
+  "una_v6_dir": "<una_v6_root>\\UNA-win64x-<versiune>",
+  "secrets_dir": "<directorul proprietarului cu fișierele de parole (în afara git și a arhivelor)>",
+  "pwfile": "<calea fișierului proprietarului cu rânduri «cheie: parola»>",
+  "pwkey": "<cheia rândului din pwfile pentru schema țintă, de ex. schema cu litere mici>",
+  "schema": "<SCHEMA_ȚINTĂ, de ex. CLIENT>",
+  "dsn_source": "<alias TNS al bazei de producție (numai citire)>",
+  "dsn_target": "<alias TNS al copiei de test (aici se scrie)>",
+  "target_db_name": "<DB_NAME al copiei de test — plasă de siguranță în hdb.dev()>"
+}
