@@ -1,0 +1,105 @@
+{
+"table": "TSLRPRM_CALEND_PRAZDN",
+"key": [
+"DD"
+],
+"mode": "insert_missing",
+"cols": [
+"DD",
+"ORAS_S_12",
+"COMENT"
+],
+"rows": [
+[
+{
+"$d": "2027-01-01 00:00:00"
+},
+0,
+"Anul Nou"
+],
+[
+{
+"$d": "2027-01-07 00:00:00"
+},
+0,
+"Nasterea lui Isus Hristos (Craciunul pe stil vechi)"
+],
+[
+{
+"$d": "2027-01-08 00:00:00"
+},
+0,
+"Nasterea lui Isus Hristos (Craciunul pe stil vechi)"
+],
+[
+{
+"$d": "2027-03-08 00:00:00"
+},
+0,
+"Ziua internationala a femeii"
+],
+[
+{
+"$d": "2027-05-01 00:00:00"
+},
+0,
+"Ziua internationala a solidaritatii oamenilor muncii"
+],
+[
+{
+"$d": "2027-05-02 00:00:00"
+},
+0,
+"Pastele (prima zi)"
+],
+[
+{
+"$d": "2027-05-03 00:00:00"
+},
+0,
+"Pastele (a doua zi)"
+],
+[
+{
+"$d": "2027-05-09 00:00:00"
+},
+0,
+"Ziua Victoriei si a comemorarii eroilor; Ziua Europei"
+],
+[
+{
+"$d": "2027-05-10 00:00:00"
+},
+0,
+"Pastele Blajinilor"
+],
+[
+{
+"$d": "2027-06-01 00:00:00"
+},
+0,
+"Ziua Ocrotirii Copilului"
+],
+[
+{
+"$d": "2027-08-27 00:00:00"
+},
+0,
+"Ziua Independentei"
+],
+[
+{
+"$d": "2027-08-31 00:00:00"
+},
+0,
+"Sarbatoarea Limba noastra"
+],
+[
+{
+"$d": "2027-12-25 00:00:00"
+},
+0,
+"Nasterea lui Isus Hristos (Craciunul pe stil nou)"
+]
+]
+}

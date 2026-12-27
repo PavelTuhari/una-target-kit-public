@@ -1,0 +1,32 @@
+{
+  "_comment": "Copiați în profiles.json (nu intră în git). Fără parole: pwfile + pwkey numesc rândul «cheie: parola» din fișierul proprietarului.",
+  "oracle_home": "<ORACLE_HOME 64-bit>",
+  "tns": "<TNS_ADMIN>",
+  "protected_dbs": ["<DB_NAME_PRODUCTIE>"],
+  "packages_dir": "<KIT_ROOT>\\una_upd\\packages",
+  "profiles": {
+    "MODEL@prod": {
+      "title": "Configurația-model (de ex. MODEL) — numai citire, sursa modulelor",
+      "user": "<CONT>", "dsn": "<ALIAS_TNS_PROD>", "owner": "<SCHEMA_MODEL>", "role": "source", "dict": "ssh",
+      "pwfile": "<SECRETS_DIR>\\<fisier>.txt", "pwkey": "<cheie>"
+    },
+    "CLIENT@prod": {
+      "title": "Producția clientului — numai citire (sursa copiei și comparații)",
+      "user": "<SCHEMA_CLIENT>", "dsn": "<ALIAS_TNS_PROD>", "owner": "<SCHEMA_CLIENT>", "role": "source", "dict": "own",
+      "pwfile": "<SECRETS_DIR>\\<fisier>.txt", "pwkey": "<cheie>"
+    },
+    "CLIENT@test": {
+      "title": "Copia de test a clientului — ținta tuturor pachetelor",
+      "user": "<SCHEMA_CLIENT>", "dsn": "<ALIAS_TNS_TEST>", "owner": "<SCHEMA_CLIENT>", "role": "target", "dict": "own",
+      "pwfile": "<SECRETS_DIR>\\<fisier>.txt", "pwkey": "<cheie>",
+      "git": "<KIT_ROOT>\\una_upd\\repos\\CLIENT_test", "git_push": true
+    },
+    "CLIENT@prod-target": {
+      "title": "Producția ca țintă — NUMAI cu hotărârea scrisă a proprietarului, pentru un pachet anume",
+      "user": "<SCHEMA_CLIENT>", "dsn": "<ALIAS_TNS_PROD>", "owner": "<SCHEMA_CLIENT>", "role": "target", "dict": "own",
+      "allow_protected": "<DB_NAME_PRODUCTIE>",
+      "pwfile": "<SECRETS_DIR>\\<fisier>.txt", "pwkey": "<cheie>",
+      "git": "<KIT_ROOT>\\una_upd\\repos\\CLIENT_prod", "git_push": false
+    }
+  }
+}

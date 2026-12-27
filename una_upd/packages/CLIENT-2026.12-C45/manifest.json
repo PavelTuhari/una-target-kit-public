@@ -1,0 +1,39 @@
+{
+ "id": "CLIENT-2026.12-C45",
+ "title": {
+  "ro": "Jurnalul «04.Касса»: filtrul tipurilor de documente ca în producție (cu «Выручка касс» 1210)",
+  "ru": "Журнал «04.Касса»: фильтр типов документов как в рабочей базе (с «Выручка касс» 1210)",
+  "en": "Journal «04.Касса»: document type filter as in production (with «Выручка касс» 1210)"
+ },
+ "legal": {
+  "ro": "Sincronizare cu producția, 07.12.2026",
+  "ru": "Синхронизация с рабочей базой, 07.12.2026",
+  "en": "Sync with production, 07.12.2026"
+ },
+ "kind": "fix",
+ "status": "lege",
+ "effective": "2026-12-07",
+ "requires": [],
+ "source": {
+  "profile": "CLIENT@test",
+  "label": "CLIENT@TEST",
+  "exported": "2026-12-07 15:39:19"
+ },
+ "items": [
+  {
+   "type": "sql",
+   "name": "01_j_fs_casa",
+   "file": "sql/01_j_fs_casa.sql",
+   "undo": "sql/01_j_fs_casa_undo.sql",
+   "title": "J_FS_CASA: DOCTYPESFILTER, SQLFILTER"
+  }
+ ],
+ "refs": [],
+ "files": {
+  "NOTE_EN.md": "c96b85aa41ed837f22a9a6dad3e670d791361974c3a735b81766c2045f35f9ec",
+  "NOTE_RO.md": "502783e5653526fc6e1dac76a61bde1fdc5c720e67e4fd2659c1e842d2c9adea",
+  "NOTE_RU.md": "254bd86a2a25d471c19e4e23e6c938dab008564b9e5a70c225d1c51144ba3880",
+  "sql/01_j_fs_casa.sql": "ed982375c5362f2798eb4dbc9cc34f8388c02538d030ad25f7d0139386843b11",
+  "sql/01_j_fs_casa_undo.sql": "e60c70d59aeb16bdf293ffaba6b5b9381d8875cfe5611039e39de01fb84add92"
+ }
+}

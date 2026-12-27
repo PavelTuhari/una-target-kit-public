@@ -1,0 +1,9 @@
+{
+  "_comment": "Copiați în una_archive.json (lângă directorul una_archive; nu intră în git). Adresa serverului numai aici.",
+  "ssh_host": "<ADRESA_SERVERULUI_BAZEI>",
+  "ssh_user": "<utilizator SSH>",
+  "ssh_key": "<calea cheii SSH private>",
+  "db_alias": "<numele bazei, numai pentru documentație>",
+  "remote_dir": "<directorul DATA_PUMP_DIR pe server>",
+  "local_root": "<director local pentru arhive (discul cu loc liber)>"
+}

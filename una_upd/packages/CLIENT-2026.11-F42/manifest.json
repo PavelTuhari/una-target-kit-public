@@ -1,0 +1,64 @@
+{
+ "id": "CLIENT-2026.11-F42",
+ "title": {
+  "ro": "Cursurile oficiale BNM: încărcarea din forma «Cursuri valutare» și lucrarea zilnică (pachetul VALUTALOADER)",
+  "ru": "Официальные курсы НБМ: загрузка из формы «Валютные курсы» и ежедневное задание (пакет VALUTALOADER)",
+  "en": "Official NBM exchange rates: loading from the «Exchange rates» form and the daily job (package VALUTALOADER)"
+ },
+ "legal": {
+  "ro": "Hotărârea proprietarului din 24.11.2026",
+  "ru": "Решение владельца от 24.11.2026",
+  "en": "Owner decision of 24.11.2026"
+ },
+ "kind": "functional",
+ "status": "lege",
+ "effective": "2026-11-24",
+ "requires": [],
+ "source": {
+  "profile": "CLIENT@test",
+  "label": "CLIENT@TEST",
+  "exported": "2026-11-24 23:38:07"
+ },
+ "items": [
+  {
+   "type": "sql",
+   "name": "01_valutaloader_spec",
+   "file": "sql/01_valutaloader_spec.sql",
+   "undo": null,
+   "title": "pachetul VALUTALOADER (specificația)"
+  },
+  {
+   "type": "sql",
+   "name": "02_valutaloader_body",
+   "file": "sql/02_valutaloader_body.sql",
+   "undo": null,
+   "title": "pachetul VALUTALOADER (corpul)"
+  },
+  {
+   "type": "sql",
+   "name": "03_actiuni",
+   "file": "sql/03_actiuni.sql",
+   "undo": "sql/03_actiuni_undo.sql",
+   "title": "acțiunile formei CURS; acțiunea veche se ascunde"
+  },
+  {
+   "type": "sql",
+   "name": "04_lucrare",
+   "file": "sql/04_lucrare.sql",
+   "undo": "sql/04_lucrare_undo.sql",
+   "title": "lucrarea zilnică VALUTALOADER_DAILY"
+  }
+ ],
+ "refs": [],
+ "files": {
+  "NOTE_EN.md": "153ce9245ef68b310bdeabe8effe7122111d89b0cd6d9433635c10518f406be9",
+  "NOTE_RO.md": "996eb6afbb96c17cbfa17dda2f611277d538d311d9a1892fc6cd342adc00cfd5",
+  "NOTE_RU.md": "ead582668fd683450dfbff09a88fd6fc2640bd6e46f9a15320abdfc51f025b0b",
+  "sql/01_valutaloader_spec.sql": "8af507ea794a3f3045b5af5fec6b9e38123eb671ca796599b0a960c6da7c9f54",
+  "sql/02_valutaloader_body.sql": "65690128d88b2b57a47d13a81e3dc38f0858a9075fa08bc13d774cc7e2c82e12",
+  "sql/03_actiuni.sql": "5068879a52d2a55b0229641d9ebca3ce7fd8a8b69684b71e143c11553f8a0c97",
+  "sql/03_actiuni_undo.sql": "74989fd7b32e032aa56bd977333c45d59597c3759c899780dbacdda20ee9a774",
+  "sql/04_lucrare.sql": "bdbdd2eb6b0f3dd70224d6e6b5ae92734871848e462579a758290b550320d99e",
+  "sql/04_lucrare_undo.sql": "0061c360f943aa92b1adcb757a3a71f633658327223a524f15453971979d7157"
+ }
+}
